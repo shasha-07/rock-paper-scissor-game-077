@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: lightblue;
+}
+h1{
+    padding-bottom: 5rem;
+    font-size: 3rem;
+    color: rgb(35, 24, 24);
+}
+.choices{
+    padding-bottom: 2rem;
+
+}
+
+.choices button{
+    font-size: 7rem;
+    margin: 2rem;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: linear-gradient(to bottom right, #ffcccc, #701040);
+
+}
+.choices button:hover{
+    transform: scale(0.9);
+    transition: 0.8sec ease-in;
+    opacity: 0.5;
+  
+}
+#playerDisplay {
+    font-size: 3rem;
+}
+#computerDisplay {
+    font-size: 3rem;
+}
+#playerScore{
+    font-size: 3rem;
+}
+#computerScore{
+    font-size: 3rem;
+}
+
+#resultDisplay{
+    font-size: 4rem;
+    margin-top: 3rem;
+}
+.greenText{
+    color: green;
+}
+.redText{
+    color: red;
+}
+.pinkText{
+    color: pink;
+}
